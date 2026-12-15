@@ -94,7 +94,7 @@ flowchart LR
 
 - Họ và tên: Phạm Minh Tâm
 - Mã học viên: 2A202604097
-- Lớp: <!-- Điền -->
+- Lớp: K5-L3-Track1
 - Bài đã chọn: C · Trợ lý AI điều hướng chuyên khoa và đặt lịch khám (nối tiếp Day 24–25)
 - Link Google Sheet (quyền xem): Không dùng Google Sheets
 

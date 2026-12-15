@@ -9,7 +9,7 @@
 
 ## 2 · Trả theo cái gì
 
-- Value metric: một lịch khám đặt thành công qua trợ lý · Vì sao: attribution cao (mỗi lịch có bản ghi do trợ lý tạo), autonomy trung bình (lễ tân vẫn xác nhận), Zocdoc cũng tính tiền theo mỗi lịch
+- Value metric: một lịch khám đặt thành công qua trợ lý · Vì sao: attribution cao (lịch do trợ lý tạo), autonomy trung bình (lễ tân xác nhận), phần mềm đặt lịch Việt Nam gần như miễn phí (BookingCare, YouMed) nên neo vào lương tổng đài
 - Chi phí mỗi job: 1.138 đ · Sàn: 3.413 đ · Trần: 5.653 đ · Giá bán: 4.500 đ · Biên lãi gộp: 74,7%
 - Ngưỡng sống còn: tỷ lệ đặt thành công ≥ 50,3% · Eval hiện tại: 79,6%
 
