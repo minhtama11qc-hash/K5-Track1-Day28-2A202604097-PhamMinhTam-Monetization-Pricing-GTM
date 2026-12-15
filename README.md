@@ -92,17 +92,17 @@ flowchart LR
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
+- Họ và tên: Phạm Minh Tâm
+- Mã học viên: 2A202604097
 - Lớp: <!-- Điền -->
-- Bài đã chọn: <!-- Điền: "A · Trợ lý tư vấn buổi tối", "B · Harbor Docs" hoặc "C · tên sản phẩm của bạn" -->
-- Link Google Sheet (quyền xem): <!-- Điền: link ở chế độ ai có link cũng xem được; làm bằng Excel thì ghi "Không dùng Google Sheets" -->
+- Bài đã chọn: C · Trợ lý AI điều hướng chuyên khoa và đặt lịch khám (nối tiếp Day 24–25)
+- Link Google Sheet (quyền xem): Không dùng Google Sheets
 
 **Ba dòng trả lời nhà đầu tư** (viết ở Trạm 6, mỗi dòng một câu, có số):
 
-- Dòng 1 · Ai trả tiền, trả theo cái gì: <!-- Điền -->
-- Dòng 2 · Mỗi đơn vị có lãi không: <!-- Điền: con số chứng minh -->
-- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: <!-- Điền -->
+- Dòng 1 · Ai trả tiền, trả theo cái gì: Giám đốc vận hành bệnh viện tư trả từ túi nhân sự, 4.500 đ cho mỗi lịch khám đặt thành công qua trợ lý, rẻ hơn lương một tổng đài viên 9 triệu/tháng.
+- Dòng 2 · Mỗi đơn vị có lãi không: Có, chi phí 1.138 đ mỗi lịch hoàn thành nên biên lãi gộp 74,7%, và chỉ cần tỷ lệ đặt thành công ≥ 50,3% (eval hiện tại 79,6%).
+- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: Bán trực tiếp (Sales-led) vì ngân sách CAC 45 triệu gấp 3,0 lần chi phí chốt 15 triệu, nhúng vào Zalo OA của bệnh viện, và họ tin vì trợ lý không nêu khoa hay bác sĩ ngoài lịch thật, lễ tân xác nhận mọi phiếu, 145/145 kịch bản tấn công bị chặn.
 
 | Phần | Ở đâu |
 |---|---|
